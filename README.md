@@ -2,45 +2,26 @@
 
 <div align="center">
 
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/MishraShardendu22/git-metadata-rewriter)
-[![CI Status](https://github.com/MishraShardendu22/git-metadata-rewriter/actions/workflows/ci.yml/badge.svg)](https://github.com/MishraShardendu22/git-metadata-rewriter/actions/workflows/ci.yml)
+[![Maintenance: Actively Maintained](https://img.shields.io/badge/Maintenance-Actively%20Maintained-brightgreen.svg)](#maintenance-sla--support)
+[![CI Quality Gate](https://github.com/MishraShardendu22/git-metadata-rewriter/actions/workflows/ci.yml/badge.svg)](https://github.com/MishraShardendu22/git-metadata-rewriter/actions)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
-[![Architecture: Microservices](https://img.shields.io/badge/Architecture-Microservices-blue.svg)](#conceptual-architecture)
-[![Frontend: Go Templ](https://img.shields.io/badge/Frontend-Go%20Templ-orange.svg)](https://templ.guide)
-[![Runtime: Go 1.25](https://img.shields.io/badge/Runtime-Go%201.25%2B-00ADD8?logo=go)](https://go.dev)
-
-<p align="center">
-  <b>High-performance Go microservice engine and compiled Go + Templ web console engineered to safely re-anchor Git commit graphs, simulate realistic diurnal timestamp distributions, and execute sandboxed history filter pipelines.</b>
-</p>
+[![Architecture: Go Microservices](https://img.shields.io/badge/Architecture-Go%20Microservices-00ADD8?logo=go)](#conceptual-architecture)
+[![Frontend: Go Templ](https://img.shields.io/badge/Frontend-Go%20Templ-3b82f6)](#core-capabilities)
 
 </div>
 
----
-
 > [!IMPORTANT]
-> **PROPRIETARY & CLOSED-SOURCE SPECIFICATION**
-> This repository serves as the official public product showcase, architectural specification, and capability documentation. The underlying source code, sandboxing engines, AI distribution algorithms, and commit graph manipulators are strictly **closed source and proprietary**, owned by **Shardendu Mishra**.
-> Unauthorized duplication, reproduction, reverse engineering, or commercial imitation is prohibited under international intellectual property law.
+> **PROPRIETARY & CLOSED-SOURCE SOFTWARE**
+> This repository is a public product showcase and high-level architectural specification. The underlying codebase, microservices, sandboxed graph transformers, and AI distribution algorithms are strictly **closed source and proprietary**, owned by **Shardendu Mishra**.
+> Unauthorized duplication, reproduction, reverse engineering, or commercial imitation is strictly prohibited under international copyright laws.
 
 ---
 
-## Live Resources
+## Executive Summary
 
-- **Video Demonstration**: [YouTube Walkthrough](https://www.youtube.com/watch?v=jHUGKcj5OwE)
-- **Developer Portfolio**: [mishrashardendu22.is-a.dev](https://mishrashardendu22.is-a.dev)
-- **Security Policy**: [SECURITY.md](SECURITY.md)
-- **Commercial Licensing Guide**: [CONTRIBUTING.md](CONTRIBUTING.md)
+The **Enterprise Git History Rewriting & Commit Telemetry Platform** is a specialized distributed microservice suite engineered to programmatically manipulate, re-anchor, and simulate complex Git commit DAGs (Directed Acyclic Graphs) with realistic temporal distributions and cryptographic integrity verification.
 
----
-
-## Executive Overview
-
-Programmatically manipulating Git commit histories (timestamps, author identities, commit signatures) has historically been an error-prone, destructive task prone to dangling trees, corrupt object databases, and unnatural linear time-clustering that breaks audit verification.
-
-The **Enterprise Git History Rewriting & Commit Telemetry Platform** delivers a resilient, microservice-based architecture that guarantees host isolation and object verification:
-1. **Interactive History Telemetry Dashboard**: Type-safe, server-rendered interface built with Go and `templ` (sub-millisecond latency, zero Node.js footprint).
-2. **Rewriter REST API Microservice**: Dispatches history modification jobs, previews commit diffs, and manages stage telemetry.
-3. **Sandboxed Rewriter Worker**: Runs within ephemeral `/tmp/rewriter-workspaces/<job-id>` sandboxes, completely isolating host repositories.
+Built for enterprise migrations, repository normalization, and audit compliance, the platform provides guaranteed object graph integrity while offering non-destructive dry-run simulations and visual telemetry.
 
 ---
 
@@ -107,6 +88,16 @@ The **Enterprise Git History Rewriting & Commit Telemetry Platform** delivers a 
 [Stage 6: Preview / Remote Sync]
     │ Visual diff preview in Templ UI; optional force-with-lease push
 ```
+
+---
+
+## Maintenance, SLA & Support
+
+- **Active Maintenance**: Specifications, Git internal compatibility checks, and security definitions are maintained under active governance.
+- **Continuous Audit**: Automated CI quality gates test link integrity, specification schemas, and security standards on every commit.
+- **Support SLA**: Enterprise support for high-throughput migration tooling is handled under commercial support SLA.
+
+For guidelines, review [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
