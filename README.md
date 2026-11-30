@@ -107,7 +107,7 @@ Access to the proprietary implementation codebase, pre-built Docker containers, 
 
 - **Author & Copyright Holder**: Shardendu Mishra
 - **Direct Email**: mishrashardendu22@gmail.com
-- **Website**: [mishrashardendu22.is-a.dev](https://mishrashardendu22.is-a.dev)
+- **Website**: [mishrashardendu22.dev](https://mishrashardendu22.dev)
 - **GitHub Profile**: [@MishraShardendu22](https://github.com/MishraShardendu22)
 
 ---
